@@ -1,0 +1,5 @@
+#cd ~/mp-analytics/ops
+# chmod +x up.sh down.sh reset.sh   # один раз
+# ./up.sh     # запуск
+# ./down.sh   # стоп
+# ./reset.sh  # полный рестар.vscode
